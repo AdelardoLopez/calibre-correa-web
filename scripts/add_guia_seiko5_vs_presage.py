@@ -81,7 +81,7 @@ def main():
         m = re.search(rf"<url><loc>{re.escape(BASE)}/{PREV}</loc>.*?</url>\n", t)
         assert m
         sm.write_text(t[:m.end()] + f'  <url><loc>{URL}</loc></url>\n' + t[m.end():], encoding="utf-8"); print("✓ sitemap")
-    add = f'<p>¿¿Seiko 5 Sports o Seiko Presage SRPB41? Lee la <a href="/{SLUG}">comparativa Seiko 5 Sports vs Seiko Presage SRPB41</a>.</p>\n'
+    add = f'<p>¿Seiko 5 Sports o Seiko Presage SRPB41? Lee la <a href="/{SLUG}">comparativa Seiko 5 Sports vs Seiko Presage SRPB41</a>.</p>\n'
     for n in ["guia-seiko-5-sports-vs-orient-bambino-v5.html","guia-seiko-presage-srpb41-vs-citizen-tsuyosa.html","reloj-seiko-5-sports.html","reloj-seiko-presage-srpb41.html"]:
         p = ROOT/n; t = p.read_text(encoding="utf-8")
         if SLUG in t: continue
